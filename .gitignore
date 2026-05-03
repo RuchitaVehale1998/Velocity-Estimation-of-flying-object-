@@ -1,0 +1,20 @@
+# Video files — not included in repository
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# MATLAB auto-save files
+*.asv
+
+# MATLAB compiled files
+*.mex*
+*.p
+
+# macOS system files
+.DS_Store
+.AppleDouble
+
+# Windows system files
+desktop.ini
+Thumbs.db
